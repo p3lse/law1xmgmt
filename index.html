@@ -3,30 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>law1x — Professional Resume</title>
-  <meta name="description" content="law1x — Community & Operations. Queensland, Australia. rlawr24@gmail.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <title>LAW1X — Esports Operations Leader</title>
+  <meta name="description" content="LAW1X — Esports operations leader specialising in competitive structure, staff systems, and performance culture." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
   <style>
-    /*
-      A completely different layout:
-      - Full-bleed dark hero with centered card
-      - Split sections with vertical timeline on the left and content on the right
-      - Subtle motion, micro-interactions, keyboard accessibility
-      - Print-friendly rules
-    */
     :root{
       --bg-1:#050507;
-      --bg-2:#0b0d12;
-      --card:#0f1720;
+      --bg-2:#071023;
+      --panel:#0b1220;
       --muted:#9aa4b2;
       --text:#e6eef8;
-      --accent-a:#7c5cff;
-      --accent-b:#00d4ff;
+      --accent-1:#7c5cff;
+      --accent-2:#00d4ff;
       --glass: rgba(255,255,255,0.03);
-      --radius:14px;
-      --max-width:1100px;
+      --radius-lg:18px;
+      --radius-md:12px;
+      --radius-sm:8px;
+      --max-width:1200px;
+      --nav-height:72px;
       color-scheme: dark;
-      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     }
 
     *{box-sizing:border-box}
@@ -34,508 +30,500 @@
     body{
       margin:0;
       background:
-        radial-gradient(800px 400px at 10% 10%, rgba(124,92,255,0.06), transparent 6%),
-        radial-gradient(600px 300px at 90% 90%, rgba(0,212,255,0.03), transparent 6%),
+        radial-gradient(900px 500px at 8% 12%, rgba(124,92,255,0.08), transparent 60%),
+        radial-gradient(700px 400px at 92% 88%, rgba(0,212,255,0.04), transparent 60%),
         linear-gradient(180deg,var(--bg-1),var(--bg-2));
       color:var(--text);
       -webkit-font-smoothing:antialiased;
       -moz-osx-font-smoothing:grayscale;
-      line-height:1.45;
-      padding:28px;
-      display:flex;
-      align-items:flex-start;
-      justify-content:center;
+      overflow-x:hidden;
     }
 
     /* Page container */
-    .page{
-      width:100%;
+    .container{
       max-width:var(--max-width);
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:20px;
+      margin:0 auto;
+      padding:20px;
     }
 
-    /* Top navigation (compact) */
-    header.topbar{
+    /* NAVBAR (refined, compact) */
+    .nav{
+      height:var(--nav-height);
       display:flex;
+      align-items:center;
       justify-content:space-between;
-      align-items:center;
-      gap:12px;
-      padding:12px 16px;
-      border-radius:12px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
-      border:1px solid rgba(255,255,255,0.03);
-      box-shadow:0 8px 30px rgba(2,6,23,0.6);
-      position:sticky;
-      top:20px;
-      z-index:40;
-      backdrop-filter: blur(6px) saturate(120%);
-    }
-    .brand{display:flex;align-items:center;gap:12px}
-    .brand .mini{
-      width:44px;height:44px;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.04);
-      display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-a),var(--accent-b));
-    }
-    .brand .mini img{width:100%;height:100%;object-fit:cover;display:block}
-    .brand h1{font-size:16px;margin:0;font-weight:800}
-    .nav-actions{display:flex;gap:8px;align-items:center}
-
-    .icon-btn{
-      background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);
-      padding:8px 10px;border-radius:10px;font-weight:700;cursor:pointer;
-      transition:transform .14s ease,background .14s ease,color .14s ease;
-    }
-    .icon-btn:hover{transform:translateY(-3px);color:var(--text);background:linear-gradient(90deg, rgba(124,92,255,0.06), rgba(0,212,255,0.03))}
-
-    /* Hero / Intro card (centered, unique) */
-    .hero-wrap{
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:18px;
-      align-items:center;
-      margin-top:6px;
-    }
-    .hero{
-      position:relative;
-      padding:28px;
-      border-radius:18px;
-      overflow:hidden;
+      gap:16px;
+      padding:10px 18px;
+      border-radius:999px;
       background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
       border:1px solid rgba(255,255,255,0.04);
-      box-shadow:0 20px 60px rgba(2,6,23,0.6);
+      box-shadow:0 12px 40px rgba(0,0,0,0.6);
+      position:sticky;
+      top:18px;
+      z-index:40;
+      backdrop-filter: blur(8px) saturate(120%);
+    }
+    .brand{
+      display:flex;align-items:center;gap:12px;
+    }
+    .brand .logo{
+      width:44px;height:44px;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);
+      display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));
+    }
+    .brand .logo img{width:100%;height:100%;object-fit:cover}
+    .brand .title{font-weight:800;letter-spacing:0.02em}
+    .nav-links{display:flex;gap:12px;align-items:center}
+    .nav-links button{
+      background:transparent;border:none;color:var(--muted);font-weight:700;padding:8px 12px;border-radius:999px;cursor:pointer;
+      transition:all .16s ease;
+    }
+    .nav-links button:hover{color:var(--text);background:rgba(255,255,255,0.03);transform:translateY(-2px)}
+
+    /* Mobile hamburger */
+    .hamburger{display:none;background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px;border-radius:10px;cursor:pointer}
+    @media (max-width:980px){
+      .nav-links{display:none}
+      .hamburger{display:inline-flex}
+    }
+
+    /* HERO */
+    .hero{
+      margin-top:22px;
       display:grid;
-      grid-template-columns: 220px 1fr;
-      gap:20px;
-      align-items:center;
-    }
-
-    /* Animated background shapes */
-    .hero::before, .hero::after{
-      content:"";
-      position:absolute;
-      border-radius:50%;
-      filter:blur(60px);
-      opacity:0.12;
-      pointer-events:none;
-    }
-    .hero::before{width:420px;height:420px;left:-120px;top:-80px;background:linear-gradient(135deg,var(--accent-a),var(--accent-b))}
-    .hero::after{width:300px;height:300px;right:-80px;bottom:-80px;background:linear-gradient(135deg,var(--accent-b),var(--accent-a))}
-
-    .hero-left{
-      display:flex;flex-direction:column;align-items:center;gap:12px;
-    }
-    .avatar-large{
-      width:180px;height:180px;border-radius:18px;overflow:hidden;border:2px solid rgba(255,255,255,0.06);
-      background:linear-gradient(135deg,var(--accent-a),var(--accent-b));display:flex;align-items:center;justify-content:center;
-      transition:transform .28s cubic-bezier(.2,.9,.2,1), box-shadow .28s ease;
-      cursor:pointer;
-    }
-    .avatar-large img{width:100%;height:100%;object-fit:cover;display:block}
-    .avatar-large:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 30px 80px rgba(124,92,255,0.12)}
-
-    .hero-right{padding-right:6px}
-    .hero-title{font-size:26px;margin:0;font-weight:900;letter-spacing:-0.01em}
-    .hero-sub{color:var(--muted);margin-top:8px;font-size:14px}
-    .hero-meta{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-    .pill{background:rgba(255,255,255,0.02);padding:8px 12px;border-radius:999px;font-weight:800;color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
-
-    /* Layout below hero: two-column split with vertical timeline on left */
-    .layout{
-      display:grid;
-      grid-template-columns: 300px 1fr;
-      gap:20px;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
       align-items:start;
     }
-
-    /* Vertical timeline column */
-    .timeline-col{
-      position:relative;
-      padding:18px;
-      border-radius:14px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
-      border:1px solid rgba(255,255,255,0.02);
-      min-height:220px;
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
     }
-    .timeline-col h3{margin:0 0 12px 0;font-size:16px;font-weight:800}
+
+    .hero-left{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius-lg);
+      padding:28px;
+      border:1px solid rgba(255,255,255,0.04);
+      box-shadow:0 30px 80px rgba(0,0,0,0.6);
+      position:relative;
+      overflow:hidden;
+    }
+
+    /* Parallax shapes */
+    .shape{
+      position:absolute;border-radius:50%;filter:blur(80px);opacity:0.12;pointer-events:none;
+    }
+    .shape.a{width:520px;height:520px;left:-160px;top:-160px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2))}
+    .shape.b{width:320px;height:320px;right:-120px;bottom:-120px;background:linear-gradient(135deg,var(--accent-2),var(--accent-1))}
+
+    .kicker{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:0.18em;margin-bottom:10px}
+    .headline{font-size:34px;line-height:1.05;font-weight:900;margin:0}
+    .headline .accent{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .sub{margin-top:12px;color:var(--muted);font-size:15px;line-height:1.6}
+
+    .meta{
+      display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;
+    }
+    .pill{
+      padding:8px 12px;border-radius:999px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);font-weight:800;color:var(--muted);font-size:13px;
+    }
+
+    .cta-row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn-primary{
+      background:linear-gradient(90deg,var(--accent-1),var(--accent-2));
+      color:#071028;padding:12px 16px;border-radius:999px;border:none;font-weight:900;cursor:pointer;box-shadow:0 18px 40px rgba(124,92,255,0.12);
+      transition:transform .16s ease,box-shadow .16s ease;
+    }
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 26px 60px rgba(124,92,255,0.18)}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:10px 14px;border-radius:999px;font-weight:800;cursor:pointer}
+
+    /* HERO RIGHT (profile card) */
+    .hero-right{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius-lg);
+      padding:20px;
+      border:1px solid rgba(255,255,255,0.04);
+      box-shadow:0 18px 40px rgba(0,0,0,0.6);
+      display:flex;flex-direction:column;gap:14px;
+      align-items:stretch;
+    }
+
+    .avatar{
+      width:120px;height:120px;border-radius:14px;overflow:hidden;margin:0 auto;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));border:2px solid rgba(255,255,255,0.06);cursor:pointer;
+      transition:transform .22s ease,box-shadow .22s ease;
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .avatar:hover{transform:translateY(-6px);box-shadow:0 30px 80px rgba(124,92,255,0.12)}
+
+    .profile-name{text-align:center;font-weight:900;font-size:20px;margin-top:8px}
+    .profile-role{text-align:center;color:var(--muted);font-size:13px;margin-top:4px}
+    .profile-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+    .meta-card{padding:10px;border-radius:12px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);text-align:center}
+    .meta-card .label{font-size:12px;color:var(--muted)}
+    .meta-card .value{font-weight:700;margin-top:6px}
+
+    .profile-note{color:var(--muted);font-size:13px;margin-top:8px;text-align:center}
+
+    /* SECTIONS (two-column) */
+    .sections{
+      margin-top:28px;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
+      align-items:start;
+    }
+    @media (max-width:980px){
+      .sections{grid-template-columns:1fr}
+    }
+
+    .panel{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius-lg);
+      padding:20px;
+      border:1px solid rgba(255,255,255,0.04);
+      box-shadow:0 18px 40px rgba(0,0,0,0.6);
+    }
+
+    .panel h2{font-size:20px;font-weight:900;margin-bottom:10px}
+    .panel p{color:var(--muted);line-height:1.6;margin-bottom:10px}
+
+    /* MODERN TIMELINE */
     .timeline{
-      display:flex;flex-direction:column;gap:12px;
-      position:relative;padding-left:18px;
+      position:relative;
+      padding-left:28px;
+      display:flex;
+      flex-direction:column;
+      gap:22px;
+      margin-top:8px;
     }
     .timeline::before{
       content:"";
-      position:absolute;left:28px;top:56px;bottom:18px;width:2px;background:linear-gradient(180deg,var(--accent-a),var(--accent-b));opacity:0.12;border-radius:2px;
+      position:absolute;
+      left:12px;top:0;bottom:0;width:3px;background:linear-gradient(var(--accent-1),var(--accent-2));opacity:0.28;border-radius:3px;
     }
     .tl-item{
-      display:flex;gap:12px;align-items:flex-start;position:relative;padding:6px 8px;border-radius:10px;
-      transition:transform .18s ease,background .18s ease;
+      position:relative;padding-left:12px;
+      transition:transform .22s cubic-bezier(.2,.9,.2,1),opacity .4s ease;
+      opacity:0;transform:translateY(12px);
     }
-    .tl-item:hover{transform:translateX(6px);background:linear-gradient(90deg, rgba(124,92,255,0.03), rgba(0,212,255,0.02))}
+    .tl-item.visible{opacity:1;transform:none}
     .tl-dot{
-      width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--accent-a),var(--accent-b));flex:0 0 14px;margin-left:14px;margin-top:6px;border:2px solid rgba(0,0,0,0.4);
+      width:14px;height:14px;border-radius:50%;position:absolute;left:-22px;top:6px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));border:2px solid rgba(0,0,0,0.6);
+      box-shadow:0 0 0 6px rgba(124,92,255,0.08);
+      transform:scale(0.8);opacity:0;transition:transform .28s ease,opacity .28s ease;
     }
-    .tl-content h4{margin:0;font-size:14px}
-    .tl-content p{margin:6px 0 0 0;color:var(--muted);font-size:13px}
+    .tl-item.visible .tl-dot{transform:scale(1);opacity:1}
 
-    /* Main content column */
-    .content-col{
-      display:flex;flex-direction:column;gap:18px;
-    }
+    .tl-item h3{font-size:15px;font-weight:800;margin:0 0 6px 0}
+    .tl-item p{font-size:14px;color:var(--muted);line-height:1.6;margin:0 0 6px 0}
 
-    .section{
-      padding:18px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
-      border:1px solid rgba(255,255,255,0.02);
-      transition:transform .18s ease;
-    }
-    .section:hover{transform:translateY(-6px)}
-    .section h3{margin:0 0 12px 0;font-size:16px;font-weight:800}
+    /* RIGHT COLUMN (competencies & contact) */
+    .side-card{display:flex;flex-direction:column;gap:12px}
+    .list-title{font-weight:800;margin-bottom:8px}
+    .list{color:var(--muted);line-height:1.6;font-size:14px}
 
-    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-    .project-card{padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(255,255,255,0.02)}
-    .project-card h4{margin:0 0 6px 0}
-    .project-card p{margin:0;color:var(--muted);font-size:13px}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .contact-actions .btn-primary{padding:10px 14px}
+    .contact-actions .btn-ghost{padding:9px 12px}
 
-    .skills-wrap{display:flex;flex-wrap:wrap;gap:8px}
-    .skill-chip{padding:8px 12px;border-radius:999px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);font-weight:800;color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+    /* FOOTER */
+    .footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px;padding-bottom:40px}
 
-    /* Footer actions */
-    .actions-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-    .primary{background:linear-gradient(90deg,var(--accent-a),var(--accent-b));color:#071028;padding:10px 14px;border-radius:10px;border:none;font-weight:900;cursor:pointer}
-    .secondary{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:10px 12px;border-radius:10px;cursor:pointer}
-
-    /* Small utilities */
-    .muted{color:var(--muted);font-size:13px}
-    a{color:inherit;text-decoration:none}
-
-    /* Entrance animations */
-    .reveal{opacity:0;transform:translateY(12px);animation:reveal .7s ease forwards}
-    .reveal.delay-1{animation-delay:.06s}
-    .reveal.delay-2{animation-delay:.12s}
-    .reveal.delay-3{animation-delay:.18s}
-    @keyframes reveal{to{opacity:1;transform:none}}
-
-    /* Focus styles for keyboard users */
+    /* small utilities */
     :focus{outline:3px solid rgba(124,92,255,0.14);outline-offset:3px;border-radius:8px}
-
-    /* Responsive */
-    @media (max-width:980px){
-      .hero{grid-template-columns:1fr; text-align:center}
-      .layout{grid-template-columns:1fr}
-      .timeline-col{order:2}
-      .content-col{order:1}
-      .hero-left{align-items:center}
-      .avatar-large{margin:0 auto}
-    }
-
-    /* Print */
-    @media print{
-      body{background:#000;padding:0}
-      header.topbar{display:none}
-      .avatar-large{border:none}
-      .primary,.secondary,.icon-btn{display:none}
-      .hero::before,.hero::after{display:none}
-      .page{max-width:100%}
-      .section{box-shadow:none;border:none}
-    }
   </style>
 </head>
 <body>
-  <div class="page" role="main" aria-label="Resume page">
-    <!-- Top bar -->
-    <header class="topbar reveal" role="banner" aria-label="Top navigation">
+  <div class="container">
+
+    <!-- NAV -->
+    <header class="nav" role="navigation" aria-label="Primary">
       <div class="brand" aria-hidden="false">
-        <div class="mini" title="law1x avatar">
-          <img src="https://images-ext-1.discordapp.net/external/OsRFHQiydcxlhu54GdzVLmNivUvntIbakx4CcPkIkFM/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1285098941637197899/e3e604da1a955e12fade4ed4be42b02e.png?format=webp&quality=lossless&width=180&height=180" alt="law1x avatar">
+        <div class="logo" aria-hidden="true">
+          <img src="https://images-ext-1.discordapp.net/external/OsRFHQiydcxlhu54GdzVLmNivUvntIbakx4CcPkIkFM/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1285098941637197899/e3e604da1a955e12fade4ed4be42b02e.png?format=webp&quality=lossless&width=180&height=180" alt="">
         </div>
-        <h1>law1x</h1>
+        <div>
+          <div class="title">LAW1X</div>
+          <div class="nav-role" style="color:var(--muted);font-size:12px">Esports Operations & Management</div>
+        </div>
       </div>
 
-      <div class="nav-actions" role="navigation" aria-label="Top actions">
-        <button class="icon-btn" id="copyTop" title="Copy email">Copy Email</button>
-        <button class="icon-btn" id="mailTop" title="Send email">Email</button>
-        <button class="icon-btn" id="printTop" title="Print">Print</button>
-      </div>
+      <nav class="nav-links" aria-label="Site">
+        <button data-scroll="#hero">Overview</button>
+        <button data-scroll="#experience">Experience</button>
+        <button data-scroll="#competencies">Competencies</button>
+        <button data-scroll="#contact">Contact</button>
+      </nav>
+
+      <button class="hamburger" aria-label="Open menu" title="Open menu" id="hamburger" style="display:none">☰</button>
     </header>
 
-    <!-- Hero -->
-    <section class="hero-wrap">
-      <div class="hero reveal delay-1" aria-labelledby="introTitle">
-        <div class="hero-left">
-          <div class="avatar-large" id="avatarLarge" title="Open avatar in new tab">
-            <img src="https://images-ext-1.discordapp.net/external/OsRFHQiydcxlhu54GdzVLmNivUvntIbakx4CcPkIkFM/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1285098941637197899/e3e604da1a955e12fade4ed4be42b02e.png?format=webp&quality=lossless&width=180&height=180" alt="law1x avatar">
-          </div>
+    <!-- HERO -->
+    <section id="hero" class="hero" aria-label="Overview">
+      <div class="hero-left" role="region" aria-labelledby="hero-heading">
+        <div class="shape a" aria-hidden="true"></div>
+        <div class="shape b" aria-hidden="true"></div>
+
+        <div class="kicker">Application: Esports Manager</div>
+        <h1 id="hero-heading" class="headline">Esports operations leader focused on <span class="accent">structure, standards, and performance culture</span></h1>
+        <p class="sub">I build and grow competitive organizations from scratch into structured teams. My background includes roster development, player management, media direction, operational design, and brand growth strategies.</p>
+
+        <div class="meta" role="list" aria-label="Highlights">
+          <div class="pill" role="listitem">Competitive operations</div>
+          <div class="pill" role="listitem">Staff systems & hierarchy</div>
+          <div class="pill" role="listitem">Media & brand alignment</div>
+          <div class="pill" role="listitem">Tier 1 standards mindset</div>
         </div>
 
-        <div class="hero-right">
-          <h2 id="introTitle" class="hero-title">I’m <strong>law1x</strong> — community operator, creator, and growth lead.</h2>
-          <div class="hero-sub">Queensland, Australia • <span class="muted">rlawr24@gmail.com</span></div>
-
-          <div class="hero-meta" role="list" aria-label="Key attributes">
-            <div class="pill" role="listitem">Community Management</div>
-            <div class="pill" role="listitem">Operations</div>
-            <div class="pill" role="listitem">Content & Promotions</div>
-          </div>
-
-          <div style="margin-top:16px" class="actions-row">
-            <button class="primary" id="contactPrimary">Contact</button>
-            <button class="secondary" id="downloadHint">Save as PDF</button>
-            <button class="secondary" id="accentSwap">Swap Accent</button>
-          </div>
-
-          <div style="margin-top:12px" class="muted">Press <strong>C</strong> to jump to contact. Click avatar to open full image.</div>
+        <div class="cta-row">
+          <button class="btn-primary" data-scroll="#experience">View leadership experience</button>
+          <button class="btn-ghost" data-scroll="#contact">Contact for serious offers</button>
         </div>
       </div>
+
+      <aside class="hero-right" aria-label="Profile summary">
+        <div class="avatar" id="avatarClick" role="button" tabindex="0" aria-label="Open avatar image">
+          <img src="https://images-ext-1.discordapp.net/external/OsRFHQiydcxlhu54GdzVLmNivUvntIbakx4CcPkIkFM/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1285098941637197899/e3e604da1a955e12fade4ed4be42b02e.png?format=webp&quality=lossless&width=180&height=180" alt="LAW1X avatar">
+        </div>
+
+        <div class="profile-name">LAW1X</div>
+        <div class="profile-role">Esports Operations Leader</div>
+
+        <div class="profile-meta" role="list">
+          <div class="meta-card" role="listitem">
+            <div class="label">Location</div>
+            <div class="value">Queensland, Australia</div>
+          </div>
+          <div class="meta-card" role="listitem">
+            <div class="label">Application</div>
+            <div class="value">Esports Manager</div>
+          </div>
+          <div class="meta-card" role="listitem">
+            <div class="label">Focus</div>
+            <div class="value">Structure & Systems</div>
+          </div>
+          <div class="meta-card" role="listitem">
+            <div class="label">Contact</div>
+            <div class="value">rlawr24@gmail.com</div>
+          </div>
+        </div>
+
+        <div class="profile-note">I lead competitive, media, and community divisions with a systems-first approach to performance and stability.</div>
+      </aside>
     </section>
 
-    <!-- New layout: left timeline, right content -->
-    <div class="layout">
-      <!-- Timeline column -->
-      <aside class="timeline-col reveal delay-2" aria-labelledby="timelineTitle">
-        <h3 id="timelineTitle">Experience Timeline</h3>
-        <div class="timeline" role="list">
-          <div class="tl-item" role="listitem" aria-labelledby="t1">
-            <div class="tl-dot" aria-hidden="true"></div>
-            <div class="tl-content">
-              <h4 id="t1">Sarrow — Co Owner <span class="muted">• 5 months</span></h4>
-              <p>Worked from staff to top role without investment; led operations and TikTok channel growth.</p>
+    <!-- SECTIONS -->
+    <section class="sections" aria-label="Main content">
+
+      <!-- LEFT: Executive profile + timeline -->
+      <div>
+        <article class="panel" id="experience" aria-labelledby="exec-title">
+          <h2 id="exec-title">Executive Profile</h2>
+          <p>I am an esports operations leader with hands-on experience building and scaling competitive organizations into structured teams. My expertise covers roster development, player management, media direction, operational design, and brand growth strategy.</p>
+          <p>I take leadership roles that shape organizational systems: improving player performance, aligning staff responsibilities, and strengthening public presence. I have led competitive, media, and community divisions and implemented processes that increase consistency and accountability.</p>
+          <p>My objective is to contribute to a Tier 1 organization by strengthening competitive operations, professional standards, and performance culture.</p>
+        </article>
+
+        <article class="panel" style="margin-top:20px" aria-labelledby="lead-title">
+          <h2 id="lead-title">Leadership & Management Experience</h2>
+
+          <div class="timeline" aria-hidden="false">
+            <div class="tl-item" data-animate>
+              <div class="tl-dot" aria-hidden="true"></div>
+              <h3>Co‑Owner — Sarrow Esports</h3>
+              <p>Promoted to an executive role after demonstrating operational impact. Oversaw roster strategy, recruitment evaluation, and performance standards. Managed scrim scheduling, communication channels, and alignment between competitive and media departments. Directed short‑form content strategies and introduced accountability systems to improve culture.</p>
+            </div>
+
+            <div class="tl-item" data-animate>
+              <div class="tl-dot" aria-hidden="true"></div>
+              <h3>Founder & Head of Operations — Synex</h3>
+              <p>Built infrastructure for competitive, media, and promotions divisions. Created recruitment pipelines and onboarding processes. Developed promotional strategies across social platforms and implemented communication systems to reduce friction between management and players.</p>
+            </div>
+
+            <div class="tl-item" data-animate>
+              <div class="tl-dot" aria-hidden="true"></div>
+              <h3>Founder — Fortral</h3>
+              <p>Recruited and managed 30+ staff and competitive members. Defined staff roles and reporting lines, implemented growth and discipline systems, and led long-term organizational planning.</p>
+            </div>
+
+            <div class="tl-item" data-animate>
+              <div class="tl-dot" aria-hidden="true"></div>
+              <h3>Head of Media — Beneath Esports</h3>
+              <p>Directed visual branding and announcement strategies for competitive and recruitment campaigns. Aligned media output with competitive goals and consistently executed a professional visual identity.</p>
             </div>
           </div>
+        </article>
+      </div>
 
-          <div class="tl-item" role="listitem" aria-labelledby="t2">
-            <div class="tl-dot" aria-hidden="true"></div>
-            <div class="tl-content">
-              <h4 id="t2">Synex — Founder <span class="muted">• 3 months</span></h4>
-              <p>Promotion lead; managed Twitter and community channels; delivered multiple projects.</p>
-            </div>
+      <!-- RIGHT: Competencies, philosophy, contact -->
+      <aside class="panel side-card" id="competencies" aria-labelledby="comp-title">
+        <div>
+          <h2 id="comp-title">Core Competencies</h2>
+
+          <div class="list-title">Competitive Operations</div>
+          <div class="list">Roster construction and talent evaluation; Scrim and practice coordination; Performance expectation management; Conflict resolution and internal mediation.</div>
+
+          <div class="list-title" style="margin-top:12px">Organizational Leadership</div>
+          <div class="list">Staff hierarchy structuring; Department alignment; Growth planning and operational scaling; Culture development and accountability systems.</div>
+
+          <div class="list-title" style="margin-top:12px">Brand & Public Relations</div>
+          <div class="list">Social growth strategy; Player brand visibility; Announcement management; Public-facing communications.</div>
+        </div>
+
+        <div style="margin-top:14px">
+          <h2>Management Philosophy</h2>
+          <div class="list" style="margin-top:8px">
+            <strong>Performance starts with structure.</strong><br>
+            Clear expectations reduce internal instability.<br>
+            Player well-being directly affects competitive output.<br>
+            Media exposure should support competitive credibility, not distract from it.<br>
+            Sustainable growth requires systems, not improvisation.
           </div>
+        </div>
 
-          <div class="tl-item" role="listitem" aria-labelledby="t3">
-            <div class="tl-dot" aria-hidden="true"></div>
-            <div class="tl-content">
-              <h4 id="t3">Beneath — HOM <span class="muted">• 1 month</span></h4>
-              <p>Designed banners and supported community engagement and media tasks.</p>
-            </div>
-          </div>
+        <div id="contact" style="margin-top:14px">
+          <h2>Contact</h2>
+          <div class="list" style="margin-top:8px">
+            <div class="contact-label" style="color:var(--muted)">Email</div>
+            <div class="contact-value" style="font-weight:800;margin-bottom:8px">rlawr24@gmail.com</div>
+            <div class="contact-label" style="color:var(--muted)">Location</div>
+            <div class="contact-value" style="font-weight:800">Queensland, Australia</div>
 
-          <div class="tl-item" role="listitem" aria-labelledby="t4">
-            <div class="tl-dot" aria-hidden="true"></div>
-            <div class="tl-content">
-              <h4 id="t4">Chronic — Management <span class="muted">• 1 month</span></h4>
-              <p>Operational support and active community presence.</p>
-            </div>
-          </div>
-
-          <div class="tl-item" role="listitem" aria-labelledby="t5">
-            <div class="tl-dot" aria-hidden="true"></div>
-            <div class="tl-content">
-              <h4 id="t5">WTJ — Operations <span class="muted">• 2 months</span></h4>
-              <p>Behind-the-scenes operations and process improvements.</p>
+            <div class="contact-actions" style="margin-top:12px">
+              <button class="btn-primary" id="emailBtn">Open email</button>
+              <button class="btn-ghost" id="copyBtn">Copy email</button>
             </div>
           </div>
         </div>
       </aside>
+    </section>
 
-      <!-- Content column -->
-      <main class="content-col" aria-label="Main content">
-        <!-- Projects -->
-        <section class="section reveal delay-3" id="projects" aria-labelledby="projectsTitle">
-          <h3 id="projectsTitle">Selected Projects</h3>
-          <div class="projects-grid" role="list">
-            <article class="project-card" role="listitem" aria-labelledby="p1">
-              <h4 id="p1">TikTok Growth (Sarrow)</h4>
-              <p>Led short-form content strategy and execution; improved engagement and handed over channel operations.</p>
-            </article>
-
-            <article class="project-card" role="listitem" aria-labelledby="p2">
-              <h4 id="p2">Community Promotions (Synex)</h4>
-              <p>Promotion lead — coordinated campaigns, managed social presence, and completed multiple deliverables.</p>
-            </article>
-
-            <article class="project-card" role="listitem" aria-labelledby="p3">
-              <h4 id="p3">Visual Assets (Beneath)</h4>
-              <p>Banner and media design to support community events and recruitment.</p>
-            </article>
-          </div>
-        </section>
-
-        <!-- Skills & Education -->
-        <section class="section reveal" id="skills" aria-labelledby="skillsTitle">
-          <h3 id="skillsTitle">Skills & Education</h3>
-          <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
-            <div style="flex:1;min-width:220px">
-              <div class="skills-wrap" role="list" aria-label="Skills list">
-                <div class="skill-chip" role="listitem">Community Management</div>
-                <div class="skill-chip" role="listitem">Operations</div>
-                <div class="skill-chip" role="listitem">Content Creation</div>
-                <div class="skill-chip" role="listitem">Promotion & Marketing</div>
-                <div class="skill-chip" role="listitem">Team Leadership</div>
-                <div class="skill-chip" role="listitem">Banner Design</div>
-              </div>
-            </div>
-
-            <div style="width:320px;min-width:220px">
-              <h4 style="margin:0 0 8px 0">Education</h4>
-              <div class="muted"><strong>Fortral — Founder</strong></div>
-              <div class="muted" style="margin-top:6px">Recruited over 30 people; invested and ran operations.</div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Contact -->
-        <section class="section reveal" id="contact" aria-labelledby="contactTitle">
-          <h3 id="contactTitle">Contact</h3>
-          <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
-            <div style="flex:1;min-width:220px">
-              <div class="muted">Email</div>
-              <div style="font-weight:900;margin-top:6px">rlawr24@gmail.com</div>
-              <div style="margin-top:12px" class="muted">Location</div>
-              <div style="font-weight:900;margin-top:6px">Queensland, Australia</div>
-            </div>
-
-            <div style="display:flex;flex-direction:column;gap:8px;min-width:180px">
-              <button class="primary" id="openMail">Open Email</button>
-              <button class="secondary" id="copyContact">Copy Email</button>
-              <button class="secondary" id="printContact">Print Resume</button>
-            </div>
-          </div>
-        </section>
-
-        <div class="muted" style="text-align:center;padding:6px">Made with care • <strong>law1x</strong> • Queensland</div>
-      </main>
-    </div>
+    <div class="footer">LAW1X • Esports Operations & Management • Built for Tier 1 standards.</div>
   </div>
 
   <script>
-    /* Robust, single-file interactions and polished micro UX.
-       - Defensive checks for element existence
-       - Accessible keyboard shortcuts
-       - Accent swap, copy, mailto, print, avatar open
-    */
+    // Smooth scroll for nav and CTA buttons
+    document.querySelectorAll("[data-scroll]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var selector = btn.getAttribute("data-scroll");
+        var target = document.querySelector(selector);
+        if(target){
+          target.scrollIntoView({behavior:"smooth", block:"start"});
+        }
+      });
+    });
 
+    // Avatar open in new tab (accessible)
     (function(){
-      const email = "rlawr24@gmail.com";
-
-      // Utility: transient notification
-      function notify(msg){
-        const n = document.createElement('div');
-        n.textContent = msg;
-        n.style.position = 'fixed';
-        n.style.right = '20px';
-        n.style.bottom = '20px';
-        n.style.padding = '10px 14px';
-        n.style.borderRadius = '10px';
-        n.style.fontWeight = '800';
-        n.style.zIndex = 9999;
-        n.style.background = 'linear-gradient(90deg,var(--accent-a),var(--accent-b))';
-        n.style.color = '#071028';
-        n.style.boxShadow = '0 12px 36px rgba(0,0,0,0.6)';
-        n.style.transition = 'opacity .25s ease, transform .25s ease';
-        n.style.opacity = '1';
-        document.body.appendChild(n);
-        setTimeout(()=>{ n.style.opacity = '0'; n.style.transform = 'translateY(8px)'; }, 1400);
-        setTimeout(()=>n.remove(), 1900);
+      var avatar = document.getElementById("avatarClick");
+      if(avatar){
+        avatar.addEventListener("click", function(){ var img = avatar.querySelector("img"); if(img && img.src) window.open(img.src, "_blank"); });
+        avatar.addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " ") { e.preventDefault(); var img = avatar.querySelector("img"); if(img && img.src) window.open(img.src, "_blank"); }});
       }
+    })();
 
-      // Copy with fallback
-      function copyText(t){
-        if(navigator.clipboard && navigator.clipboard.writeText){
-          navigator.clipboard.writeText(t).then(()=>notify('Email copied'));
-        } else {
-          const ta = document.createElement('textarea');
-          ta.value = t; ta.style.position='fixed'; ta.style.left='-9999px';
-          document.body.appendChild(ta); ta.select();
-          try{ document.execCommand('copy'); notify('Email copied'); } catch(e){ notify('Copy failed'); }
-          ta.remove();
-        }
-      }
-
-      // Element bindings
-      const copyTop = document.getElementById('copyTop');
-      const mailTop = document.getElementById('mailTop');
-      const printTop = document.getElementById('printTop');
-      const contactPrimary = document.getElementById('contactPrimary');
-      const downloadHint = document.getElementById('downloadHint');
-      const accentSwap = document.getElementById('accentSwap');
-      const avatarLarge = document.getElementById('avatarLarge');
-      const openMail = document.getElementById('openMail');
-      const copyContact = document.getElementById('copyContact');
-      const printContact = document.getElementById('printContact');
-
-      if(copyTop) copyTop.addEventListener('click', ()=> copyText(email));
-      if(mailTop) mailTop.addEventListener('click', ()=> window.location.href = 'mailto:' + email + '?subject=Hello%20law1x');
-      if(printTop) printTop.addEventListener('click', ()=> window.print());
-      if(contactPrimary) contactPrimary.addEventListener('click', ()=> {
-        const el = document.getElementById('contact');
-        if(el) el.scrollIntoView({behavior:'smooth'});
-        notify('Jumped to contact');
-      });
-      if(downloadHint) downloadHint.addEventListener('click', ()=> notify('Use Print → Save as PDF in your browser'));
-      if(accentSwap) accentSwap.addEventListener('click', ()=> {
-        const root = document.documentElement;
-        const a = getComputedStyle(root).getPropertyValue('--accent-a').trim();
-        if(a === '#7c5cff'){
-          root.style.setProperty('--accent-a','#00d4ff');
-          root.style.setProperty('--accent-b','#7c5cff');
-        } else {
-          root.style.setProperty('--accent-a','#7c5cff');
-          root.style.setProperty('--accent-b','#00d4ff');
-        }
-        notify('Accent swapped');
-      });
-
-      if(avatarLarge){
-        avatarLarge.addEventListener('click', ()=> {
-          const img = avatarLarge.querySelector('img');
-          if(img && img.src) window.open(img.src, '_blank', 'noopener');
+    // Email button and copy
+    (function(){
+      var emailBtn = document.getElementById("emailBtn");
+      if(emailBtn){
+        emailBtn.addEventListener("click", function(){
+          window.location.href = "mailto:rlawr24@gmail.com?subject=Esports%20Manager%20Application%20-%20LAW1X";
         });
       }
+      var copyBtn = document.getElementById("copyBtn");
+      if(copyBtn){
+        copyBtn.addEventListener("click", function(){
+          var text = "rlawr24@gmail.com";
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(text).then(function(){ flash("Email copied"); }, function(){ flash("Copy failed"); });
+          } else {
+            var ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.left = "-9999px"; document.body.appendChild(ta); ta.select();
+            try{ document.execCommand("copy"); flash("Email copied"); } catch(e){ flash("Copy failed"); } ta.remove();
+          }
+        });
+      }
+    })();
 
-      if(openMail) openMail.addEventListener('click', ()=> window.location.href = 'mailto:' + email + '?subject=Hello%20law1x');
-      if(copyContact) copyContact.addEventListener('click', ()=> copyText(email));
-      if(printContact) printContact.addEventListener('click', ()=> window.print());
+    // Tiny flash notification
+    function flash(msg){
+      var el = document.createElement("div");
+      el.textContent = msg;
+      el.style.position = "fixed";
+      el.style.right = "20px";
+      el.style.bottom = "20px";
+      el.style.background = "linear-gradient(90deg,var(--accent-1),var(--accent-2))";
+      el.style.color = "#071028";
+      el.style.padding = "10px 14px";
+      el.style.borderRadius = "10px";
+      el.style.fontWeight = "800";
+      el.style.boxShadow = "0 12px 36px rgba(0,0,0,0.6)";
+      el.style.zIndex = 9999;
+      document.body.appendChild(el);
+      setTimeout(function(){ el.style.opacity = "0"; el.style.transform = "translateY(8px)"; }, 1400);
+      setTimeout(function(){ el.remove(); }, 1900);
+    }
 
-      // Keyboard shortcut: 'c' to jump to contact
-      window.addEventListener('keydown', (e) => {
-        if(e.key && e.key.toLowerCase() === 'c' && !e.ctrlKey && !e.metaKey && !e.altKey){
-          const el = document.getElementById('contact');
-          if(el) el.scrollIntoView({behavior:'smooth'});
-          notify('Contact focused');
-        }
-      });
-
-      // Intersection observer for subtle reveal (progressive)
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
+    // Reveal timeline and panels on scroll (IntersectionObserver)
+    (function(){
+      var observer = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
           if(entry.isIntersecting){
-            entry.target.classList.add('reveal');
+            entry.target.classList.add("visible");
+            // reveal child timeline items if present
+            entry.target.querySelectorAll("[data-animate]").forEach(function(item, idx){
+              setTimeout(function(){
+                item.classList.add("visible");
+              }, idx * 120);
+            });
             observer.unobserve(entry.target);
           }
         });
-      }, {threshold: 0.12});
+      }, {threshold:0.12});
 
-      document.querySelectorAll('.reveal').forEach(el => {
-        // already has reveal class for initial animation; ensure it's observed for reflow
-        observer.observe(el);
+      // Observe panels
+      document.querySelectorAll(".panel").forEach(function(panel){
+        observer.observe(panel);
       });
 
-      // Accessibility: ensure focus outlines for keyboard users only
-      (function(){
-        let mouseUsed = false;
-        window.addEventListener('mousedown', ()=> mouseUsed = true);
-        window.addEventListener('keydown', ()=> mouseUsed = false);
-        document.addEventListener('focusin', (e)=>{
-          if(mouseUsed) e.target.style.outline = 'none';
-        });
-      })();
-
-      // Defensive: prevent broken image display by adding alt fallback
-      document.querySelectorAll('img').forEach(img=>{
-        img.addEventListener('error', ()=> {
-          img.style.display = 'none';
-        });
+      // Observe tl-items individually as fallback
+      document.querySelectorAll(".tl-item").forEach(function(item){
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(e){
+            if(e.isIntersecting){
+              e.target.classList.add("visible");
+              io.unobserve(e.target);
+            }
+          });
+        }, {threshold:0.18});
+        io.observe(item);
       });
-
     })();
+
+    // Responsive nav: show hamburger on small screens and toggle nav links
+    (function(){
+      var hamburger = document.getElementById("hamburger");
+      var navLinks = document.querySelector(".nav-links");
+      function updateHamburger(){
+        if(window.innerWidth <= 980){
+          hamburger.style.display = "inline-flex";
+        } else {
+          hamburger.style.display = "none";
+          if(navLinks) navLinks.style.display = "flex";
+        }
+      }
+      updateHamburger();
+      window.addEventListener("resize", updateHamburger);
+      if(hamburger && navLinks){
+        hamburger.addEventListener("click", function(){
+          if(navLinks.style.display === "flex") navLinks.style.display = "none";
+          else navLinks.style.display = "flex";
+        });
+      }
+    })();
+
+    // Defensive: hide broken images
+    document.querySelectorAll("img").forEach(function(img){
+      img.addEventListener("error", function(){ img.style.display = "none"; });
+    });
   </script>
 </body>
 </html>
